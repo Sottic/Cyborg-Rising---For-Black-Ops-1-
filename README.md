@@ -2,8 +2,6 @@
 
 **Art Deco Kino** · Zombies Fusion · Plutonium T5 · PC
 
-Fight your way from the stained-glass foyer to the theatre stage. The lights are out, the Mystery Box moves, and the Cyborgs can stop in their tracks when Cortex speaks. Get the power back on and link the teleporter for a trip to Pack-a-Punch.
-
 **[Download the playable ZIP](https://github.com/Sottic/Cyborg-Rising---For-Black-Ops-1-/releases/download/kino-playtest-2026.12.15/Cyborg-Rising-BO1-Kino-2026.12.15.zip)** &nbsp; · &nbsp; [Installation and troubleshooting](INSTALL.md) &nbsp; · &nbsp; [Release notes](https://github.com/Sottic/Cyborg-Rising---For-Black-Ops-1-/releases/tag/kino-playtest-2026.12.15)
 
 > **15 December 2026 playtest** · Solo Zombies on Windows. The release ZIP includes the map and its matching Fusion files. GitHub’s **Code → Download ZIP** and **Source code** archives contain the documentation only.
