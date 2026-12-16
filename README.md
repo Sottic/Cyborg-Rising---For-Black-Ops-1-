@@ -6,8 +6,56 @@
 
 **[Download the playable ZIP](https://github.com/Sottic/Cyborg-Rising---For-Black-Ops-1-/releases/download/kino-playtest-2026.12.15/Cyborg-Rising-BO1-Kino-2026.12.15.zip)** &nbsp; · &nbsp; [Installation and troubleshooting](INSTALL.md) &nbsp; · &nbsp; [Release notes](https://github.com/Sottic/Cyborg-Rising---For-Black-Ops-1-/releases/tag/kino-playtest-2026.12.15)
 
-
--
+***Gun List***
+The mod comes with all the guns straight from Online soo thats
+Pistols
+- M1911
+- M9 Akimbo
+- .44 Magnum 
+- G18
+- G18 Akimbo - Full auto
+Submachine guns
+- MP5K
+- Mini-Uzi
+- P90
+- PP2000
+- TMP
+- UMP45
+Assault rifles
+- AK-47 
+- CAR-T 
+- FAL
+- FAMAS
+- M14 EBR
+- M16A4
+- M4A1 Tech
+- MTR (TAR-21)
+- SCAR-H Holographic
+Shotguns
+- Model 1887
+- Ranger
+- SPAS-12
+- Striker
+- M1014
+Sniper rifles
+- AS50
+- Intervention
+- WA2000
+Light machine guns
+- L86 LSW
+- AUG HBAR
+Launchers
+- AT4
+- M79 Thumper
+- XM-25
+Wonder Weapons
+- Ray Gun
+- Wunderwaffe DG-2
+- Thundergun
+- Scavenger 
+Special weapons
+- Explosive Crossbow
+- Ballistic Knife
 
 | Rounds survived in a row | Reward |
 | ---: | --- |
