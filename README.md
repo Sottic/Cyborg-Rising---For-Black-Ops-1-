@@ -2,9 +2,7 @@
 
 **Art Deco Kino** · Zombies Fusion · Plutonium T5 · PC
 
-**[Download the playable ZIP](https://github.com/Sottic/Cyborg-Rising---For-Black-Ops-1-/releases/download/kino-classic-2026.12.16/Cyborg-Rising-BO1-Kino-2026.12.16.zip)** &nbsp; · &nbsp; [Installation and troubleshooting](INSTALL.md) &nbsp; · &nbsp; [Release notes](https://github.com/Sottic/Cyborg-Rising---For-Black-Ops-1-/releases/tag/kino-classic-2026.12.16)
 
-**Classic Zombies · December 16, 2026**
 
 As of right now this only really supports Cyborg Theatre. More Online maps will come later
 
