@@ -16,7 +16,7 @@ The mod comes with all the guns straight from Online soo thats
 - M9 Akimbo
 - .44 Magnum
 - G18
-- G18 Akimbo - Full auto
+- G18 Akimbo
 
 ### Submachine guns
 
