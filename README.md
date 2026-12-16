@@ -91,3 +91,8 @@ Keep going without getting downed to earn these perks. You can turn Perk Pops on
 ## Bug reports
 
 If you spot any major bugs let me know, a screenshot massive helps out if its visual and if technical shift tilde to bring up the full console.
+
+## Credits
+
+Mega credits go to Jbleezy for making https://github.com/Jbleezy/BO1-Reimagined - as this mod is built on top of it with heavy changes.
+
