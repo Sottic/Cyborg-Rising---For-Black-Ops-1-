@@ -6,6 +6,11 @@
 
 **[Download the playable ZIP](https://github.com/Sottic/Cyborg-Rising---For-Black-Ops-1-/releases/download/kino-playtest-2026.12.15/Cyborg-Rising-BO1-Kino-2026.12.15.zip)** &nbsp; · &nbsp; [Installation and troubleshooting](INSTALL.md) &nbsp; · &nbsp; [Release notes](https://github.com/Sottic/Cyborg-Rising---For-Black-Ops-1-/releases/tag/kino-playtest-2026.12.15)
 
+
+As of right now this only really supports Cyborg Theatre. More Online maps will come later
+
+
+
 The mod comes with all the guns straight from Online soo thats
 
 ***Gun List***
