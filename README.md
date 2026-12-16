@@ -8,8 +8,6 @@
 
 As of right now this only really supports Cyborg Theatre. More Online maps will come later
 
-If you're updating, move the old `Zombies-Fusion` folder out of `mods` first. Extract the playable ZIP and copy `Zombies-Fusion` into `%LOCALAPPDATA%\Plutonium\storage\t5\mods\`. Load **Zombies Fusion** in the Mods menu and enter `map zombie_foyer` in the console to start Cyborg Theatre.
-
 The mod comes with all the guns straight from Online soo thats
 
 ## Gun List
