@@ -48,7 +48,7 @@ The mod comes with all the guns straight from Online soo thats
 - M1014
 
 ### Sniper Rifles
--Barret 50. Cal
+- Barret 50. Cal
 - AS50
 - Intervention
 - WA2000
