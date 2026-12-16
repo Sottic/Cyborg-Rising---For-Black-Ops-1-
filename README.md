@@ -23,6 +23,7 @@ Submachine guns
 - PP2000
 - TMP
 - UMP45
+  
 Assault Rifles
 - AK-47 
 - CAR-T 
@@ -33,19 +34,23 @@ Assault Rifles
 - M4A1 Tech
 - MTR (TAR-21)
 - SCAR-H Holographic
+  
 Shotguns
 - Model 1887
 - Ranger
 - SPAS-12
 - Striker
 - M1014
+  
 Sniper Rifles
 - AS50
 - Intervention
 - WA2000
+  
 Light machine guns
 - L86 LSW
 - AUG HBAR
+  
 Launchers
 - AT4
 - M79 Thumper
@@ -54,7 +59,8 @@ Wonder Weapons
 - Ray Gun
 - Wunderwaffe DG-2
 - Thundergun
-- Scavenger 
+- Scavenger
+- Ray Gun MK2
 Special weapons
 - Explosive Crossbow
 - Ballistic Knife
@@ -69,9 +75,3 @@ Special weapons
 ## Playtest notes
 
 If you spot any major bugs let me know, a screenshot massive helps out if its visual and if technical shift tilde to bring up the full console.
-
-## Credits
-
-**Sottic** · Cyborg Rising and Zombies Fusion integration. Thanks to the Black Ops and Plutonium modding communities, the Reimagined and Perk Mod contributors, and the artists behind the perk badges.
-
-Unofficial fan project inspired by Call of Duty Online. Credit to Treyarch, Raven Software, Activision and the original game teams. Game assets and trademarks belong to their respective owners. 
