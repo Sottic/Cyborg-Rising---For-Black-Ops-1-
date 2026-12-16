@@ -29,21 +29,21 @@ The mod comes with all the guns straight from Online soo thats
 
 ### Assault Rifles
 
-- AK-47
+- AK-47 ( Gets Flamethrower when PAP'ed)
 - CAR-T
 - FAL
 - FAMAS
 - M14 EBR
 - M16A4
-- M4A1 Tech
+- M4A1 Tech w/ M203 
 - MTR (TAR-21)
-- SCAR-H Holographic
+- SCAR-H Holographic ( Gets Masterkey when PAP'ed)
 
 ### Shotguns
 
 - Model 1887
 - Ranger
-- SPAS-12
+- SPAS-12 ( Gets Dragon's Breath Rounds when PAP'ed)
 - Striker
 - M1014
 
