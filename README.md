@@ -57,6 +57,8 @@ The mod comes with all the guns straight from Online soo thats
 
 - L86 LSW
 - AUG HBAR
+- RPD
+- M240
 
 ### Launchers
 
@@ -83,7 +85,7 @@ Keep going without getting downed to earn these perks. You can turn Perk Pops on
 
 | Rounds survived in a row | Reward | What it does |
 | ---: | --- | --- |
-| 5 | Carpenter Soda | Super Fast repairs and places a C4 Trap |
+| 5 | Carpenter Soda | Super fast barrier repairs and places a C4 Trap |
 | 10 | Discount Soda | 10% Cashback when you buy something |
 | 18 | Electro | Not Electric Cherry but a defensive perk, when a enemy hits you they get zapped and instantly die, has a 30 second cool down. |
 | 30 | Scavenger Soda | Cyborgs have a 15% chance to drop ammo on their dead body and restores 5% of currently held gun, except Wonder Weapons obvs |
