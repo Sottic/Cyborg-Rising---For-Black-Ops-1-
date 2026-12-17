@@ -2,7 +2,7 @@
 
 **Art Deco Kino** · Zombies Fusion · Plutonium T5 · PC
 
-
+## Mainly designed for SOLO only - Private matches havent been tested at all
 
 As of right now this only really supports Cyborg Theatre. More Online maps will come later
 
