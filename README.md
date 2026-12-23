@@ -40,6 +40,9 @@ Machine Manufacturing Plant - Der Riese
 
 And a unused version of a Art Deco Styled Kino! Of which has been added back and done with care.
 
+
+As of this Mod I've done Kino and Outpost, Cyborg Lab coming soon!
+
 ## Gameplay
 
 The mode is very faithful to how Cyborg Rising feels with a near perfect 1:1 HUD recreation.
