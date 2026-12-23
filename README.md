@@ -1,5 +1,22 @@
 <div align="center">
 
+# What is this? 
+Cyborg Rising is a gamemode featured in the exclusive China only version of COD known as Call of Duty Online /  使命召唤Online
+Its a strange mixed hodgepodge of different COD games thrown together ; this particular build is from 2014 * ( I think) 
+As such the Cyborgs Rising feeling is close to normal zombies with points and stuff, no battery system. 
+
+
+It featured 4 maps 
+Outpost - Nacht 
+Cyborg Lab - Verruckt 
+Ghost Swamp - Shi no Numa
+Machine Manufacturing Plant - Der Riese
+
+And a unused version of a Art Deco Styled Kino! Of which has been added back and done with care.
+
+
+ 
+
 # Cyborg Rising for Black Ops 1
 
 **Outpost & Cyborg Theatre** · Zombies Fusion · Plutonium T5 · PC
