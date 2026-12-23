@@ -17,6 +17,7 @@ The mod comes with guns straight from Call of Duty Online.
 - M1911
 - M9 Akimbo
 - .44 Magnum
+- Desert Eagle
 - G18
 - G18 Akimbo
 
@@ -28,21 +29,25 @@ The mod comes with guns straight from Call of Duty Online.
 - PP2000
 - TMP
 - UMP45
+- Vector
 
 ### Assault Rifles
 
 - AK-47 (gets Flamethrower when Pack-a-Punched)
+- AN-94
 - CAR-T
 - FAL
 - FAMAS
 - M14 EBR
-- M16A4
-- M4A1 Tech w/ M203
+- M16A4 (gets grenade launcher when Pack-a-Punched)
+- M4A1 Grenadier w/ M203
 - MTR (TAR-21)
 - SCAR-H Holographic (gets Masterkey when Pack-a-Punched)
 
 ### Shotguns
 
+- AA-12
+- KSG-12
 - Model 1887
 - Ranger
 - SPAS-12 (gets Dragon's Breath Rounds when Pack-a-Punched)
@@ -51,7 +56,7 @@ The mod comes with guns straight from Call of Duty Online.
 
 ### Sniper Rifles
 
-- Barrett .50 Cal
+- Barrett M107
 - AS50
 - Intervention
 - WA2000
