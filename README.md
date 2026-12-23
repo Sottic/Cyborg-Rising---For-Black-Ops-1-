@@ -2,11 +2,13 @@
 
 **Art Deco Kino** · Zombies Fusion · Plutonium T5 · PC
 
-## Mainly designed for SOLO only - Private matches havent been tested at all
+**[Download the latest release](https://github.com/Sottic/Cyborg-Rising---For-Black-Ops-1-/releases/latest)**
 
-As of right now this only really supports Cyborg Theatre. More Online maps will come later
+## Mainly designed for solo — private matches haven't been tested at all
 
-The mod comes with all the guns straight from Online soo thats
+As of right now, this only supports Cyborg Theatre. More Online maps will come later.
+
+The mod comes with guns straight from Call of Duty Online.
 
 ## Gun List
 
@@ -18,7 +20,7 @@ The mod comes with all the guns straight from Online soo thats
 - G18
 - G18 Akimbo
 
-### Submachine guns
+### Submachine Guns
 
 - MP5K
 - Mini-Uzi
@@ -29,31 +31,32 @@ The mod comes with all the guns straight from Online soo thats
 
 ### Assault Rifles
 
-- AK-47 ( Gets Flamethrower when PAP'ed)
+- AK-47 (gets Flamethrower when Pack-a-Punched)
 - CAR-T
 - FAL
 - FAMAS
 - M14 EBR
 - M16A4
-- M4A1 Tech w/ M203 
+- M4A1 Tech w/ M203
 - MTR (TAR-21)
-- SCAR-H Holographic ( Gets Masterkey when PAP'ed)
+- SCAR-H Holographic (gets Masterkey when Pack-a-Punched)
 
 ### Shotguns
 
 - Model 1887
 - Ranger
-- SPAS-12 ( Gets Dragon's Breath Rounds when PAP'ed)
+- SPAS-12 (gets Dragon's Breath Rounds when Pack-a-Punched)
 - Striker
 - M1014
 
 ### Sniper Rifles
-- Barret 50. Cal
+
+- Barrett .50 Cal
 - AS50
 - Intervention
 - WA2000
 
-### Light machine guns
+### Light Machine Guns
 
 - L86 LSW
 - AUG HBAR
@@ -72,9 +75,9 @@ The mod comes with all the guns straight from Online soo thats
 - Wunderwaffe DG-2
 - Thundergun
 - Scavenger
-- Ray Gun MK2
+- Ray Gun Mk2
 
-### Special weapons
+### Special Weapons
 
 - Explosive Crossbow
 - Ballistic Knife
@@ -85,16 +88,15 @@ Keep going without getting downed to earn these perks. You can turn Perk Pops on
 
 | Rounds survived in a row | Reward | What it does |
 | ---: | --- | --- |
-| 5 | Carpenter Soda | Super fast barrier repairs and places a C4 Trap |
-| 10 | Discount Soda | 10% Cashback when you buy something |
-| 18 | Electro | Not Electric Cherry but a defensive perk, when a enemy hits you they get zapped and instantly die, has a 30 second cool down. |
-| 30 | Scavenger Soda | Cyborgs have a 15% chance to drop ammo on their dead body and restores 5% of currently held gun, except Wonder Weapons obvs |
+| 5 | Carpenter Soda | Super-fast barrier repairs and places a C4 trap behind repaired barriers (blows up when all boards break again). |
+| 10 | Discount Soda | 10% cashback when you buy something. |
+| 18 | Electro | Not Electric Cherry, but a defensive perk: when an enemy hits you, there's a 30% chance they get zapped and instantly die (skips bosses; also powers nearby perk machines if power isn't on yet). |
+| 30 | Scavenger Soda | Cyborgs have a 25% chance to drop ammo on their body (up to 12 bags on the map at once) that restores 5% reserve ammo for your held gun (or another eligible primary). Excludes Wonder Weapons, Crossbow, Ballistic Knife, and Minigun. |
 
-## Bug reports
+## Bug Reports
 
-If you spot any major bugs let me know, a screenshot massive helps out if its visual and if technical shift tilde to bring up the full console.
+If you spot any major bugs, let me know. A screenshot massively helps if it's visual; if it's technical, press `Shift + ~` to bring up the full console.
 
 ## Credits
 
-Mega credits go to Jbleezy for making https://github.com/Jbleezy/BO1-Reimagined - as this mod is built on top of it with heavy changes.
-
+Mega credits go to Jbleezy for making [BO1-Reimagined](https://github.com/Jbleezy/BO1-Reimagined), as this mod is built on top of it with heavy changes.
