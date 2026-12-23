@@ -19,20 +19,7 @@
 
 ## v1.2 · Outpost
 
-Both maps now launch from the same Zombies Fusion menu. Download **Cyborg-Rising-BO1-v1.2.zip** from the release page. The source archives contain only the guides.
-
-**Upgrading from an earlier build?** Back up the complete Zombies-Fusion folder outside the mods directory. Install this release in a fresh folder. Copying over the old version leaves test scripts behind.
-
-## Choose a map
-
-Load **Zombies Fusion** once, then open **Zombies → Solo**. These two maps use Classic rules with Cyborgs, Online weapons and optional Perk Pops. The original Black Ops maps keep their existing Fusion rules.
-
-| Map | What to expect |
-| --- | --- |
-| **Outpost** | A tight survival challenge. Juggernog and Speed Cola are the only two machines. Stay on your feet to earn Perk Pops. There is no Pack-a-Punch. |
-| **Cyborg Theatre** | The Art Deco version of Kino. Face Mech Hounds, link the teleporter to the lobby pad and reach Pack-a-Punch. |
-
-Designed for solo. Co-op and dedicated servers remain unverified.
+Designed for solo. 
 
 ## Gun List
 
@@ -126,7 +113,7 @@ Keep going without getting downed to earn these perks. You can turn Perk Pops on
 
 ## Bug Reports
 
-Please include the map, round, weapon and what happened just before the issue. A short clip helps with visual bugs. For a script error, include the first error message and hide any personal information.
+Please include the map, round, weapon and what happened just before the issue. A short clip helps with visual bugs.
 
 ## Credits
 
