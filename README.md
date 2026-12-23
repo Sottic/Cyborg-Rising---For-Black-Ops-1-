@@ -1,21 +1,3 @@
-<div align="center">
-
-# What is this? 
-Cyborg Rising is a gamemode featured in the exclusive China only version of COD known as Call of Duty Online /  使命召唤Online
-Its a strange mixed hodgepodge of different COD games thrown together ; this particular build is from 2014 * ( I think) 
-As such the Cyborgs Rising feeling is close to normal zombies with points and stuff, no battery system. 
-
-
-It featured 4 maps 
-Outpost - Nacht 
-Cyborg Lab - Verruckt 
-Ghost Swamp - Shi no Numa
-Machine Manufacturing Plant - Der Riese
-
-And a unused version of a Art Deco Styled Kino! Of which has been added back and done with care.
-
-
- 
 
 # Cyborg Rising for Black Ops 1
 
@@ -34,13 +16,43 @@ And a unused version of a Art Deco Styled Kino! Of which has been added back and
 
 </div>
 
-## v1.2 · Outpost
 
-Designed for solo. 
+
+<div align="center">
+
+ </div>
+
+# What is this? 
+Cyborg Rising is a gamemode featured in the exclusive China only version of COD known as Call of Duty Online /  使命召唤Online
+Its a strange mixed hodgepodge of different COD games thrown together ; this particular build is from 2014 * ( I think) 
+As such the Cyborgs Rising feeling is close to normal zombies with points and stuff, no battery system. 
+
+
+It featured 4 maps 
+
+Outpost - Nacht 
+
+Cyborg Lab - Verruckt 
+
+Ghost Swamp - Shi no Numa
+
+Machine Manufacturing Plant - Der Riese
+
+And a unused version of a Art Deco Styled Kino! Of which has been added back and done with care.
+
+## Gameplay
+
+The mode is very faithful to how Cyborg Rising feels with a near perfect 1:1 HUD recreation.
+Extra power ups such as the Perk Bottle and Bonus Points are in every map
+
+Along side the Perk Pops system, which is like MW3's Specialist Strike Chain
+The more round you survive the more bonus perks you get! 
+
+*These perks have been slightly changed for better balancing
+
 
 ## Gun List
 
-The list covers both maps. Availability depends on the map and the weapon source. Pack-a-Punch notes apply to Cyborg Theatre.
 
 ### Pistols
 
