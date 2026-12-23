@@ -1,8 +1,23 @@
+<div align="center">
+
 # Cyborg Rising for Black Ops 1
 
 **Art Deco Kino** · Zombies Fusion · Plutonium T5 · PC
 
-**[Download the latest release](https://github.com/Sottic/Cyborg-Rising---For-Black-Ops-1-/releases/latest)**
+[![Latest Release](https://img.shields.io/github/v/release/Sottic/Cyborg-Rising---For-Black-Ops-1-?style=for-the-badge&color=d97706&label=Release)](https://github.com/Sottic/Cyborg-Rising---For-Black-Ops-1-/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/Sottic/Cyborg-Rising---For-Black-Ops-1-/total?style=for-the-badge&color=2563eb&label=Downloads)](https://github.com/Sottic/Cyborg-Rising---For-Black-Ops-1-/releases)
+![Platform](https://img.shields.io/badge/Platform-Plutonium%20T5%20(PC)-18181b?style=for-the-badge)
+![Mode](https://img.shields.io/badge/Mode-Solo%20Tested-16a34a?style=for-the-badge)
+
+<br>
+
+[![Download Latest Release](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F_Download_Latest_Release-2ea043?style=for-the-badge)](https://github.com/Sottic/Cyborg-Rising---For-Black-Ops-1-/releases/latest)
+[![View All Releases](https://img.shields.io/badge/%F0%9F%93%A6_All_Releases-30363d?style=for-the-badge)](https://github.com/Sottic/Cyborg-Rising---For-Black-Ops-1-/releases)
+[![Report a Bug](https://img.shields.io/badge/%F0%9F%90%9B_Report_a_Bug-d73a49?style=for-the-badge)](https://github.com/Sottic/Cyborg-Rising---For-Black-Ops-1-/issues)
+
+</div>
+
+---
 
 ## Mainly designed for solo — private matches haven't been tested at all
 
