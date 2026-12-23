@@ -2,7 +2,7 @@
 
 # Cyborg Rising for Black Ops 1
 
-**Art Deco Kino** · Zombies Fusion · Plutonium T5 · PC
+**Outpost & Cyborg Theatre** · Zombies Fusion · Plutonium T5 · PC
 
 [![Latest Release](https://img.shields.io/github/v/release/Sottic/Cyborg-Rising---For-Black-Ops-1-?style=for-the-badge&color=d97706&label=Release)](https://github.com/Sottic/Cyborg-Rising---For-Black-Ops-1-/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/Sottic/Cyborg-Rising---For-Black-Ops-1-/total?style=for-the-badge&color=2563eb&label=Downloads)](https://github.com/Sottic/Cyborg-Rising---For-Black-Ops-1-/releases)
@@ -12,20 +12,31 @@
 <br>
 
 [![Download Latest Release](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F_Download_Latest_Release-2ea043?style=for-the-badge)](https://github.com/Sottic/Cyborg-Rising---For-Black-Ops-1-/releases/latest)
-[![View All Releases](https://img.shields.io/badge/%F0%9F%93%A6_All_Releases-30363d?style=for-the-badge)](https://github.com/Sottic/Cyborg-Rising---For-Black-Ops-1-/releases)
+[![Install guide](https://img.shields.io/badge/Install_Guide-30363d?style=for-the-badge)](INSTALL.md)
 [![Report a Bug](https://img.shields.io/badge/%F0%9F%90%9B_Report_a_Bug-d73a49?style=for-the-badge)](https://github.com/Sottic/Cyborg-Rising---For-Black-Ops-1-/issues)
 
 </div>
 
----
+## v1.2 · Outpost
 
-## Mainly designed for solo — private matches haven't been tested at all
+Both maps now launch from the same Zombies Fusion menu. Download **Cyborg-Rising-BO1-v1.2.zip** from the release page. The source archives contain only the guides.
 
-As of right now, this only supports Cyborg Theatre. More Online maps will come later.
+**Upgrading from an earlier build?** Back up the complete Zombies-Fusion folder outside the mods directory. Install this release in a fresh folder. Copying over the old version leaves test scripts behind.
 
-The mod comes with guns straight from Call of Duty Online.
+## Choose a map
+
+Load **Zombies Fusion** once, then open **Zombies → Solo**. These two maps use Classic rules with Cyborgs, Online weapons and optional Perk Pops. The original Black Ops maps keep their existing Fusion rules.
+
+| Map | What to expect |
+| --- | --- |
+| **Outpost** | A tight survival challenge. Juggernog and Speed Cola are the only two machines. Stay on your feet to earn Perk Pops. There is no Pack-a-Punch. |
+| **Cyborg Theatre** | The Art Deco version of Kino. Face Mech Hounds, link the teleporter to the lobby pad and reach Pack-a-Punch. |
+
+Designed for solo. Co-op and dedicated servers remain unverified.
 
 ## Gun List
+
+The list covers both maps. Availability depends on the map and the weapon source. Pack-a-Punch notes apply to Cyborg Theatre.
 
 ### Pistols
 
@@ -108,14 +119,14 @@ Keep going without getting downed to earn these perks. You can turn Perk Pops on
 
 | Rounds survived in a row | Reward | What it does |
 | ---: | --- | --- |
-| 5 | Carpenter Soda | Super-fast barrier repairs and places a C4 trap behind repaired barriers (blows up when all boards break again). |
+| 5 | Carpenter Soda | Super-fast barrier repairs. The C4 trap behind a repaired barrier explodes when all the boards break again. |
 | 10 | Discount Soda | 10% cashback when you buy something. |
-| 18 | Electro | Not Electric Cherry, but a defensive perk: when an enemy hits you, there's a 30% chance they get zapped and instantly die (skips bosses; also powers nearby perk machines if power isn't on yet). |
-| 30 | Scavenger Soda | Cyborgs have a 25% chance to drop ammo on their body (up to 12 bags on the map at once) that restores 5% reserve ammo for your held gun (or another eligible primary). Excludes Wonder Weapons, Crossbow, Ballistic Knife, and Minigun. |
+| 18 | Electro | When a regular enemy hits you, there is a 30% chance it dies from an electric shock. Electro can also power nearby perk machines before power is on. |
+| 30 | Scavenger Soda | Each eligible kill has a 25% chance to drop a bag. Up to 12 bags can be active. Each restores 5% reserve ammo for your held gun or another eligible primary. Excludes Wonder Weapons, Crossbow, Ballistic Knife, and Minigun. |
 
 ## Bug Reports
 
-If you spot any major bugs, let me know. A screenshot massively helps if it's visual; if it's technical, press `Shift + ~` to bring up the full console.
+Please include the map, round, weapon and what happened just before the issue. A short clip helps with visual bugs. For a script error, include the first error message and hide any personal information.
 
 ## Credits
 
