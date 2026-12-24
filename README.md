@@ -24,7 +24,7 @@
 
 # What is this? 
 Cyborg Rising is a gamemode featured in the exclusive China only version of COD known as Call of Duty : Online /  使命召唤 : Online
-It's a strange hodgepodge of different COD games thrown together ; this particular build is from 2014 * ( I think) 
+It's a strange hodgepodge of different COD games thrown together ; this particular build is from 2014 (Specifically 1.1.1.13)
 As such the Cyborgs Rising feeling is close to normal zombies with points and stuff, no battery system. 
 
 
