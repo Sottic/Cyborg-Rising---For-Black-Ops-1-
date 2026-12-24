@@ -11,47 +11,38 @@
 <br>
 
 [![Download Latest Release](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F_Download_Latest_Release-2ea043?style=for-the-badge)](https://github.com/Sottic/Cyborg-Rising---For-Black-Ops-1-/releases/latest)
-[![Install guide](https://img.shields.io/badge/Install_Guide-30363d?style=for-the-badge)](INSTALL.md)
 [![Report a Bug](https://img.shields.io/badge/%F0%9F%90%9B_Report_a_Bug-d73a49?style=for-the-badge)](https://github.com/Sottic/Cyborg-Rising---For-Black-Ops-1-/issues)
 
-</div>
+# What is this?
+Cyborg Rising is a game mode featured in the exclusive China-only version of COD known as Call of Duty: Online / 使命召唤: Online.
+It's a strange hodgepodge of different COD games thrown together; this particular build is from 2014 (specifically 1.1.1.13).
+As such, the Cyborg Rising feeling is close to normal zombies with points and stuff, no battery system.
 
 
+It featured 4 maps
 
-<div align="center">
+Outpost - Nacht
 
- </div>
-
-# What is this? 
-Cyborg Rising is a gamemode featured in the exclusive China only version of COD known as Call of Duty : Online /  使命召唤 : Online
-It's a strange hodgepodge of different COD games thrown together ; this particular build is from 2014 (Specifically 1.1.1.13)
-As such the Cyborgs Rising feeling is close to normal zombies with points and stuff, no battery system. 
-
-
-It featured 4 maps 
-
-Outpost - Nacht 
-
-Cyborg Lab - Verruckt 
+Cyborg Lab - Verrückt
 
 Ghost Swamp - Shi no Numa
 
 Machine Manufacturing Plant - Der Riese
 
-And an unused version of an Art Deco Styled Kino! Of which has been added back and done with care.
+And an unused version of an Art Deco-styled Kino, which has been added back and done with care.
 
 
-As of this Mod I've done Kino and Outpost, Cyborg Lab coming soon!
+As of this mod, I've done Kino and Outpost; Cyborg Lab coming soon!
 
 ## Gameplay
 
-The mode is very faithful to how Cyborg Rising feels with a near perfect 1:1 HUD recreation.
-Extra power ups such as the Perk Bottle and Bonus Points are in every map
+The mode is very faithful to how Cyborg Rising feels with a near-perfect 1:1 HUD recreation.
+Extra power-ups such as the Perk Bottle and Bonus Points are in every map.
 
-Alongside the Perk Pops system, which is like MW3's Specialist Strike Chain
-The more rounds you survive the more bonus perks you get! 
+Alongside the Perk Pops system, which is like MW3's Specialist Strike Chain.
+The more rounds you survive the more bonus perks you get!
 
-*These perks have been slightly changed for better balancing
+*These perks have been slightly changed for better balancing.
 
 
 ## Gun List
